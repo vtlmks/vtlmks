@@ -1,4 +1,4 @@
-# Lord Orangutan, Third Earl of Not My Problem
+# Lord Orangutan
 
 *Distinguished Fellow, Royal Society of Unsolicited Pull Requests.*
 
@@ -6,12 +6,13 @@ C & Assembly programmer. M680x0, x86/x86-64. Specialising in persuading processo
 
 ### Areas of Particular Interest
 
+- **[ffutf](https://github.com/vtlmks/ffutf)** - A C99 library for UTF-8 validation and conversion between UTF-8 and UTF-16LE using AVX2 and AVX-512.
 - **[ffbase64](https://github.com/vtlmks/ffbase64)** - A single-header C99 MIME Base64 decoder that uses AVX-512 VBMI and is tuned for AMD Zen 5.
 - **[ffpng](https://github.com/vtlmks/ffpng)** - A high-performance PNG decoder written from scratch in C.
 - **[mindchess](https://github.com/vtlmks/mindchess)** - A high-performance chess move generator. Billions of positions examined per second. His Lordship remains unable to play chess at anything approaching this speed.
+- **[ipv4-avx512](https://github.com/vtlmks/ipv4-avx512)** - A single-header C parser for dotted-decimal IPv4 addresses using AVX-512.
 - **[ipv6-avx512](https://github.com/vtlmks/ipv6-avx512)** - A high-performance IPv6 parser using AVX-512.
 - **[mkgui](https://github.com/vtlmks/mkgui)** - A lightweight GUI toolkit for Linux and Windows, written in C with minimal dependencies.
-- **[mkcomp](https://github.com/vtlmks/mkcomp)** - A lightweight X11 compositor featuring shadows, rounded corners, and other modern conveniences.
 
 ### Research Interests
 

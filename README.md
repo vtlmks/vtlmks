@@ -22,6 +22,13 @@ His Lordship believes performance claims should be supported by reproducible mea
 
 The compiler has occasionally expressed a different opinion.
 
+### Rules of Conduct
+
+The Royal Society of Unsolicited Pull Requests has two unwritten rules:
+
+1.
+2.
+
 ### Professional Unavailability
 
 His Lordship is unavailable for employment, consulting, speaking engagements, code reviews, interviews and other professional opportunities, however interesting or rewarding they may appear.
